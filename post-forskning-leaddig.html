@@ -1,87 +1,80 @@
 <!DOCTYPE html>
-<html lang="nb">
+<html lang="no">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>LeadDig — Mari-Ann Letnes</title>
-<meta name="description" content="Ledelse og læring for utvikling av lærernes profesjonsfaglige digitale kompetanse. Pågående prosjekt ved NTNU.">
-<meta property="og:title" content="LeadDig">
-<meta property="og:description" content="Ledelse og læring for utvikling av lærernes profesjonsfaglige digitale kompetanse. Pågående prosjekt ved NTNU.">
-<meta property="og:image" content="https://mariannletnes.com/portrett-mork.jpg">
-<meta property="og:type" content="article">
-<meta property="og:url" content="https://mariannletnes.com/post-forskning-leaddig.html">
-<meta name="theme-color" content="#1E2A45">
-<link rel="icon" type="image/svg+xml" href="ikon.svg">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;1,9..144,300;1,9..144,400&family=Jost:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="stil.css">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400;1,700&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f8f6f2;--text:#111110;--muted:#78736c;--border:rgba(0,0,0,.08);--ink:#1c1a17;--pop:#b84a2e}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:var(--bg);font-family:'Inter',sans-serif;color:var(--text)}
+nav{background:var(--ink);padding:0 48px;height:56px;display:flex;align-items:center;justify-content:space-between}
+.nav-brand{font-family:'Playfair Display',serif;font-size:1.4rem;font-weight:700;color:#fff;text-decoration:none}
+.nav-brand span{color:var(--pop);font-style:italic}
+.nav-links{display:flex;gap:28px;list-style:none}
+.nav-links a{font-size:.7rem;text-transform:uppercase;letter-spacing:.1em;color:rgba(255,255,255,.5);text-decoration:none}
+.nav-links a:hover,.nav-links a.active{color:#fff}
+.header{background:var(--ink);padding:56px 48px}
+.top-stripe{height:18px;background:var(--pop)}
+.inner{max-width:1100px;margin:0 auto;display:grid;grid-template-columns:1fr 420px;gap:30px;align-items:center}
+.header-copy{min-width:0}
+.tag{display:inline-block;background:var(--pop);color:#fff;font-size:.62rem;letter-spacing:.14em;text-transform:uppercase;padding:4px 10px;border-radius:2px;margin-bottom:16px}
+h1{font-family:'Playfair Display',serif;font-size:2.5rem;line-height:1.15;color:#fff;margin-bottom:12px}
+.sub{color:rgba(255,255,255,.56);line-height:1.8;max-width:760px}
+.header-img{width:100%;height:auto;display:block;border-radius:4px}
+main{max-width:760px;margin:0 auto;padding:48px 48px 80px}
+h2{font-family:'Playfair Display',serif;font-size:1.35rem;margin:28px 0 10px}
+p{line-height:1.8;margin-bottom:14px}
+.box{border:1px solid var(--border);border-left:3px solid var(--pop);padding:16px 18px;background:#fff;margin:22px 0}
+a{color:var(--pop);text-decoration:none;word-break:break-word}
+a:hover{text-decoration:underline}
+footer{background:var(--ink);padding:24px 48px;display:flex;justify-content:space-between;font-size:.72rem;color:rgba(255,255,255,.35)}
+@media(max-width:900px){.inner{grid-template-columns:1fr}.header-img{max-width:520px}}
+@media(max-width:640px){nav,.header,main,footer{padding-left:20px;padding-right:20px}.nav-links{display:none}h1{font-size:2rem}}
+</style>
 </head>
 <body>
-
-<nav class="site-nav" aria-label="Hovedmeny">
-  <div class="nav-inner">
-    <a class="signature" href="index.html">Mari-Ann Letnes</a>
-    <ul class="nav-links">
-      <li><a href="omside.html">Om meg</a></li>
-      <li><a href="forskning.html">Forskning</a></li>
-      <li><a href="publikasjoner.html">Publikasjoner</a></li>
-      <li><a href="english.html" lang="en">English</a></li>
-      <li><a href="https://mariletn.substack.com" target="_blank" rel="noopener" class="sub">Abonner</a></li>
-    </ul>
-  </div>
+<nav>
+  <a href="index.html" class="nav-brand">Mari-Ann <span>Letnes</span></a>
+  <ul class="nav-links">
+    <li><a href="omside.html">Om hjemmesiden</a></li>
+    <li><a href="forskning.html" class="active">Forskning</a></li>
+    <li><a href="publikasjoner.html">Publikasjoner</a></li>
+  </ul>
 </nav>
 
-<header class="hero post">
-  <div class="hero-inner solo">
-      <p class="kicker">Pågående prosjekt, jeg deltar</p>
+<section class="header">
+  <div class="inner">
+    <div class="header-copy">
+      <span class="tag">FoU-prosjekt</span>
       <h1>LeadDig</h1>
-      <p class="hero-desc">Leadership and learning for the development of teachers’ professional digital competence.</p>
-  </div>
-</header>
-
-<main>
-
-<div class="wrap">
-  <div class="prose col">
-    <h2>Kort om prosjektet</h2>
-    <p>Prosjektet undersøker ledelse og læring for utvikling av lærernes profesjonsfaglige digitale kompetanse.</p>
-
-    <h2 class="spacer">Pågående arbeid</h2>
-    <p><a href="post-forskning-skoleledelse-litteraturgjennomgang.html">Systematisk litteraturgjennomgang: skoleledelse og profesjonsfaglig digital kompetanse, 2017 til 2026</a>. En gjennomgang av 467 studier om hvordan skoleledere legger til rette for kollektiv profesjonslæring og utvikling av digital kompetanse. Arbeidet er i prosess.</p>
-
-    <h2 class="spacer">Publisering</h2>
-    <p>Letnes, M.-A. (2025). <a href="https://www.tandfonline.com/doi/full/10.1080/02619768.2025.2565634" target="_blank" rel="noopener">European Journal of Teacher Education</a>.</p>
-
-    <p class="source">Offisiell prosjektside: <a href="https://www.ntnu.edu/ilu/research/leadership-and-learning-for-the-development-of-teachers-professional-digital-competence" target="_blank" rel="noopener">LeadDig hos NTNU</a>.</p>
-  </div>
-</div>
-
-</main>
-
-<section class="band" aria-labelledby="abonner">
-  <div class="inner subscribe">
-    <div>
-      <p class="section-label">Nyhetsbrev</p>
-      <h2 class="section-heading" id="abonner">Nye innlegg rett i innboksen</h2>
-      <p>Jeg skriver om forskning, undervisning og digital teknologi i pedagogisk praksis.</p>
+      <p class="sub">Leadership and learning for the development of teachers' professional digital competence.</p>
     </div>
-    <div class="actions">
-      <a class="button" href="https://mariletn.substack.com" target="_blank" rel="noopener">Abonner på Substack <svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M2 6h8M6 2l4 4-4 4"/></svg></a>
-      <a class="link-quiet" href="omside.html">Foredrag og oppdrag</a>
-    </div>
+    <img src="Bilder/LeadDigLOGO-kopi.jpg" alt="LeadDig" class="header-img">
   </div>
 </section>
+<div class="top-stripe"></div>
 
-<footer class="site-footer">
-  <div class="footer-inner">
-    <a class="signature" href="index.html">Mari-Ann Letnes</a>
-    <p class="footer-info">
-      Institutt for lærerutdanning &nbsp;·&nbsp; NTNU &nbsp;·&nbsp; <a href="mailto:mari.ann.letnes@ntnu.no">mari.ann.letnes@ntnu.no</a><br>
-      <a href="index.html">Forsiden</a> &nbsp;·&nbsp; <a href="forskning.html">Forskning</a> &nbsp;·&nbsp; <a href="publikasjoner.html">Publikasjoner</a> &nbsp;·&nbsp; <a href="omside.html">Om meg</a>
-    </p>
-  </div>
+<main>
+  <div class="box">LeadDig er et pågående prosjekt der jeg deltar. Denne siden fungerer som lokal landingsside med plass for egne refleksjoner og prosjektoppdateringer.</div>
+
+  <h2>Kort om prosjektet</h2>
+  <p>Prosjektet undersøker ledelse og læring for utvikling av læreres profesjonsfaglige digitale kompetanse. Her kan du bygge ut med egne erfaringer, delanalyser og koblinger til relevante publikasjoner.</p>
+
+  <h2>Publisering</h2>
+  <p>Letnes, M.-A. (2025). <a href="https://www.tandfonline.com/doi/full/10.1080/02619768.2025.2565634" target="_blank" rel="noopener">https://doi.org/10.1080/02619768.2025.2565634</a></p>
+
+  <h2>Pågående arbeid</h2>
+  <p><a href="post-forskning-skoleledelse-litteraturgjennomgang.html">Systematisk litteraturgjennomgang: Skoleledelse og profesjonsfaglig digital kompetanse (2017–2026)</a>, en gjennomgang av 467 studier om hvordan skoleledere legger til rette for kollektiv profesjonslæring og PDC-utvikling. Forskning i prosess.</p>
+
+  <h2>Offisiell prosjektside</h2>
+  <p><a href="https://www.ntnu.edu/ilu/research/leadership-and-learning-for-the-development-of-teachers-professional-digital-competence" target="_blank" rel="noopener">https://www.ntnu.edu/ilu/research/leadership-and-learning-for-the-development-of-teachers-professional-digital-competence</a></p>
+</main>
+
+<footer>
+  <span>© Mari-Ann Letnes · Førsteamanuensis, NTNU</span>
+  <span>mariannletnes.com</span>
 </footer>
-
 </body>
 </html>
