@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex">
+<title>Sektordiagram · DigBarnehage</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --burgunder: #7a3a4a; --rosa: #e8c4c4; --rosa-lys: #f2dada;
+    --navy: #1a2a4a; --krem: #f7f0ee; --tekst: #2d1e25; --tekst-lys: #5a4a52; --hvit: #ffffff;
+  }
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { font-family:'DM Sans',sans-serif; background:var(--krem); color:var(--tekst); padding:1.5rem 1.2rem 3rem; line-height:1.6; }
+  .side { max-width:900px; margin:0 auto; }
+  .topp { display:flex; justify-content:space-between; align-items:center; gap:1rem; flex-wrap:wrap; padding-bottom:1rem; margin-bottom:1rem; border-bottom:2px solid var(--burgunder); }
+  h1 { font-family:'Playfair Display',serif; font-size:clamp(1.5rem,5vw,2rem); color:var(--navy); }
+  .knapper { display:flex; gap:0.5rem; flex-wrap:wrap; }
+  .knapp { font-family:inherit; font-size:0.8rem; font-weight:500; padding:0.5rem 1.1rem; border-radius:100px; cursor:pointer; border:1px solid rgba(122,58,74,0.3); background:transparent; color:var(--tekst-lys); }
+  .knapp.primar { background:var(--burgunder); color:#fff; border-color:transparent; }
+  .hjul-wrap { background:var(--hvit); border-radius:6px; padding:0.5rem; box-shadow:0 1px 6px rgba(0,0,0,0.06); }
+  svg { width:100%; height:auto; display:block; }
+  .celle { cursor:pointer; transition:opacity .15s; }
+  .celle:hover { opacity:.75; }
+  .skala { display:flex; justify-content:space-between; font-size:0.72rem; letter-spacing:0.06em; text-transform:uppercase; color:var(--tekst-lys); padding:0.5rem 0.8rem 0.3rem; }
+  @page { size:A4 landscape; margin:10mm; }
+  @media print { body { background:#fff; padding:0; } .knapper { display:none; } .hjul-wrap { box-shadow:none; } }
+</style>
+</head>
+<body>
+<div class="side">
+  <div class="topp">
+    <h1>Sektordiagram</h1>
+    <div class="knapper">
+      <button class="knapp primar" onclick="window.print()">Skriv ut</button>
+      <button class="knapp" id="nullstill">Nullstill</button>
+    </div>
+  </div>
+  <div class="hjul-wrap">
+    <svg id="hjul" viewBox="0 0 900 760" role="img" aria-label="Sektordiagram med åtte felt"></svg>
+    <div class="skala"><span>Midten = lite</span><span>Ytterst = mye</span></div>
+  </div>
+</div>
+
+<script>
+  var felt = [
+    ['Mestringsforventning'],
+    ['Anerkjennelse', 'og tilhørighet'],
+    ['Verdi'],
+    ['Autonomi'],
+    ['Beskytt', 'selvverdet'],
+    ['Støtte'],
+    ['Relasjon'],
+    ['Reduser kostnader']
+  ];
+  var farger = ['#e8c4c4', '#c98a95', '#a15566', '#7a3a4a'];
+  var N = felt.length, RINGER = 4, cx = 450, cy = 380, r0 = 50, steg = 55;
+  var NS = 'http://www.w3.org/2000/svg';
+  var nivaa = []; for (var q = 0; q < N; q++) nivaa.push(0);
+  var svg = document.getElementById('hjul');
+  var celler = [];
+
+  function pt(r, a){ return [cx + r * Math.cos(a), cy + r * Math.sin(a)]; }
+  function sektor(i, k){
+    var a0 = -Math.PI / 2 + (i - 0.5) * 2 * Math.PI / N, a1 = a0 + 2 * Math.PI / N;
+    var ri = r0 + (k - 1) * steg, ro = r0 + k * steg;
+    var p1 = pt(ro, a0), p2 = pt(ro, a1), p3 = pt(ri, a1), p4 = pt(ri, a0);
+    return 'M' + p1[0] + ',' + p1[1] + ' A' + ro + ',' + ro + ' 0 0 1 ' + p2[0] + ',' + p2[1] +
+           ' L' + p3[0] + ',' + p3[1] + ' A' + ri + ',' + ri + ' 0 0 0 ' + p4[0] + ',' + p4[1] + ' Z';
+  }
+  function tegn(){
+    for (var i = 0; i < N; i++){
+      celler[i] = [];
+      for (var k = 1; k <= RINGER; k++){
+        (function(i, k){
+          var p = document.createElementNS(NS, 'path');
+          p.setAttribute('d', sektor(i, k));
+          p.setAttribute('class', 'celle');
+          p.setAttribute('stroke', '#7a3a4a');
+          p.setAttribute('stroke-opacity', '0.35');
+          p.setAttribute('stroke-width', '1.2');
+          p.addEventListener('click', function(){ nivaa[i] = (nivaa[i] === k) ? k - 1 : k; oppdater(); });
+          svg.appendChild(p);
+          celler[i][k] = p;
+        })(i, k);
+      }
+      var am = -Math.PI / 2 + i * 2 * Math.PI / N;
+      var tp = pt(r0 + RINGER * steg + 20, am);
+      var c = Math.cos(am), sn = Math.sin(am);
+      var t = document.createElementNS(NS, 'text');
+      t.setAttribute('font-size', '17'); t.setAttribute('font-family', 'DM Sans, sans-serif');
+      t.setAttribute('font-weight', '500'); t.setAttribute('fill', '#1a2a4a');
+      t.setAttribute('text-anchor', c > 0.3 ? 'start' : (c < -0.3 ? 'end' : 'middle'));
+      var linjer = felt[i], h = 20;
+      // flere linjer: start høyere opp i toppen, lavere nede, så teksten holder avstand fra hjulet
+      var y0 = tp[1] + 5 - (sn < -0.3 ? (linjer.length - 1) * h : (Math.abs(sn) <= 0.3 ? (linjer.length - 1) * h / 2 : 0));
+      linjer.forEach(function(l, j){
+        var ts = document.createElementNS(NS, 'tspan');
+        ts.setAttribute('x', tp[0]); ts.setAttribute('y', y0 + j * h);
+        ts.textContent = l;
+        t.appendChild(ts);
+      });
+      svg.appendChild(t);
+    }
+    var mid = document.createElementNS(NS, 'circle');
+    mid.setAttribute('cx', cx); mid.setAttribute('cy', cy); mid.setAttribute('r', r0 - 6);
+    mid.setAttribute('fill', '#f7f0ee'); mid.setAttribute('stroke', '#7a3a4a'); mid.setAttribute('stroke-opacity', '0.35');
+    svg.appendChild(mid);
+    oppdater();
+  }
+  function oppdater(){
+    for (var i = 0; i < N; i++) for (var k = 1; k <= RINGER; k++)
+      celler[i][k].setAttribute('fill', k <= nivaa[i] ? farger[k - 1] : '#ffffff');
+  }
+  document.getElementById('nullstill').addEventListener('click', function(){
+    for (var i = 0; i < N; i++) nivaa[i] = 0;
+    oppdater();
+  });
+  tegn();
+</script>
+</body>
+</html>
