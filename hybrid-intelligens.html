@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="nb">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KI og ledelse | Foredrag og workshop med Mari-Ann Letnes</title>
+<meta name="description" content="Foredrag, workshop og rådgivning for ledere og HR om hvordan medarbeidere kan lære av hverandre og utvikle felles praksis når de bruker kunstig intelligens.">
+<meta property="og:title" content="KI og ledelse | Foredrag og workshop med Mari-Ann Letnes">
+<meta property="og:description" content="Medarbeiderne bruker KI. Hva lærer organisasjonen? Foredrag, workshop og rådgivning med Mari-Ann Letnes.">
+<meta property="og:image" content="https://mariannletnes.com/portrett-mork.jpg">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://mariannletnes.com/hybrid-intelligens.html">
+<meta name="theme-color" content="#1E2A45">
+<link rel="canonical" href="https://mariannletnes.com/hybrid-intelligens.html">
+<link rel="icon" type="image/svg+xml" href="https://mariannletnes.com/ikon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;1,9..144,300;1,9..144,400&family=Jost:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://mariannletnes.com/stil.css">
+<style>
+@layer base {
+  body{margin:0;color:#1e2a45;background:#fcfaf6;font:1.0625rem/1.55 Jost,Arial,sans-serif}
+  .site-nav,.site-footer{background:#fcfaf6;color:#1e2a45}
+  .nav-inner,.footer-inner{width:min(87%,1190px);margin:auto;padding:22px 0;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:16px}
+  .signature{font:italic 26px/1.2 Fraunces,Georgia,serif}
+  .nav-links{display:flex;gap:10px 24px;align-items:center;flex-wrap:wrap;padding:0;margin:0;list-style:none;font-size:15px}
+  .site-nav a,.site-footer a{color:inherit;text-decoration:none}
+  .site-nav a:hover,.site-footer a:hover,.nav-links a[aria-current]{text-decoration:underline;text-underline-offset:5px}
+  .nav-links .sub{border:1px solid #ac9384;border-radius:28px;padding:7px 17px;display:inline-block}
+  .footer-inner{padding-block:35px}.footer-info{font-size:15px;line-height:1.85;margin:0}
+  @media(max-width:700px){.nav-links{gap:10px 16px}.signature{font-size:24px}.nav-inner{padding:17px 0}.nav-links .sub{padding:3px 9px}}
+}
+.hi{--blue:#1e2a45;--text:#26324b;--clay:#884526;--apricot:#f4c2a4;--ivory:#fcfaf6;--serif:Fraunces,Georgia,serif;--sans:Jost,"Avenir Next",Arial,sans-serif;background:var(--ivory);color:var(--text);font:400 18px/1.56 var(--sans);text-align:left;overflow-wrap:break-word}
+.hi *{box-sizing:border-box}
+.hi :is(p,h1,h2,h3){color:inherit;margin:0;max-width:none;padding:0;letter-spacing:normal;text-transform:none;font:inherit}
+.hi .hi-width{width:min(87%,1190px);margin-inline:auto}
+.hi .hi-intro,.hi .hi-end{background:var(--blue);color:var(--ivory)}
+.hi .hi-opener{display:grid;grid-template-columns:1.46fr 1fr;align-items:center;gap:clamp(42px,6vw,96px);padding-block:clamp(66px,6.5vw,106px)}
+.hi .hi-label,.hi .hi-sublabel{font:500 .79rem/1.5 var(--sans);text-transform:uppercase;letter-spacing:.13em;color:var(--clay)}
+.hi .hi-opener>div>.hi-label{color:var(--apricot)}
+.hi h1,.hi h2,.hi .hi-question,.hi .hi-words{font:400 1.3rem/1.22 var(--serif);letter-spacing:-.027em;text-wrap:balance}
+.hi h1{font-size:clamp(3.1rem,5.1vw,4.8rem);line-height:1.04;margin:.34em 0;letter-spacing:-.036em}
+.hi h1 em{display:block;color:var(--apricot);font-weight:inherit;font-style:italic}
+.hi .hi-lead{max-width:47ch;font-size:clamp(1.1rem,1.38vw,1.25rem);line-height:1.55;color:#f6f1ed}
+.hi .hi-links{display:flex;align-items:center;gap:1.7rem;flex-wrap:wrap;margin-top:30px}
+.hi a.hi-link{color:inherit;font:500 1.04rem/1.52 var(--sans);text-decoration:underline;text-underline-offset:5px;text-decoration-thickness:1px}
+.hi a.hi-button{display:inline-block;background:var(--apricot);color:var(--blue);font:500 1.02rem/1.35 var(--sans);padding:.96rem 1.48rem;border-radius:50px;text-decoration:none;text-align:center}
+.hi a.hi-button:hover{background:var(--ivory)}
+.hi a.hi-link:hover{text-decoration-thickness:2px}
+.hi a:focus-visible{outline:3px solid currentColor;outline-offset:5px}
+.hi a.hi-button:focus-visible{outline-color:white}
+.hi .hi-note{background:#fffaf1;color:var(--blue);padding:clamp(26px,3.2vw,48px);position:relative;border-radius:3px;box-shadow:8px 9px 0 -1px #465675}
+.hi .hi-note>h2{border-bottom:1px solid #c8b5a5;padding-bottom:18px}
+.hi .hi-record{padding-top:1.45rem}
+.hi .hi-sublabel{font-size:.91rem;color:#4c586d;letter-spacing:.015em;text-transform:none}
+.hi .hi-words{margin-top:.34rem;font-size:clamp(1.4rem,1.84vw,1.78rem);line-height:1.25;letter-spacing:-.01em;text-wrap:pretty}
+.hi mark{background:linear-gradient(transparent 58%,#f2c3a2 58%,#f2c3a2 94%,transparent 94%);color:inherit;padding:0}
+.hi .hi-ask{font-size:1.02rem;padding-top:1.18rem;margin-top:1.6rem;border-top:1px solid #c8b5a5;line-height:1.45;color:#75422d}
+.hi .hi-section{padding-block:clamp(58px,6.3vw,94px)}
+.hi .hi-split{display:grid;grid-template-columns: .94fr 1.1fr;gap:clamp(42px,8vw,138px)}
+.hi h2{font:400 clamp(2.1rem,3.12vw,3.3rem)/1.12 var(--serif);letter-spacing:-.03em}
+.hi .hi-section .hi-label+h2{margin-top:.4em}
+.hi .hi-copy>p+p{margin-top:.94em}
+.hi .hi-copy>p:first-child{font-weight:500}
+.hi .hi-warm{background:#f2ece2}
+.hi #tilbud{max-width:28ch}
+.hi .hi-offers{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(28px,4vw,67px);margin-block:42px 28px}
+.hi .hi-offers section{border-top:1px solid #b9a89b;padding:20px 0 0}
+.hi h3{font:500 1.05rem/1.4 var(--sans);color:var(--clay)}
+.hi .hi-question{font-size:clamp(1.55rem,2vw,2rem);margin:.52em 0}
+.hi .hi-offers section>p:last-child{font-size:1.065rem}
+.hi .hi-questions{margin-block:1.6rem}
+.hi .hi-questions p{border-top:1px solid #d2c6bb;padding:13px 0;line-height:1.44}
+.hi .hi-questions p:last-child{border-bottom:1px solid #d2c6bb}
+.hi .hi-contact{display:flex;align-items:center;justify-content:space-between;gap:44px;flex-wrap:wrap}
+.hi .hi-contact div{flex:1 1 460px}
+.hi .hi-contact p{max-width:59ch;margin-top:1em}
+.hi [id]{scroll-margin-top:94px}
+@media(max-width:990px){
+  .hi .hi-width{width:90%}.hi .hi-opener{grid-template-columns:1.16fr 1fr;gap:34px}
+  .hi h1{font-size:clamp(2.65rem,5.15vw,3.4rem)}.hi .hi-links{gap:1rem}
+  .hi .hi-split{gap:40px}.hi .hi-offers{gap:24px}
+}
+@media(max-width:810px){
+  .hi .hi-width{width:min(87%,620px)}
+  .hi .hi-opener,.hi .hi-split,.hi .hi-offers{grid-template-columns:1fr}
+  .hi .hi-opener{padding-block:50px 65px;gap:44px}
+  .hi .hi-section{padding-block:50px}.hi .hi-split{gap:24px}
+  .hi .hi-offers{gap:30px;margin-top:32px}
+  .hi h1{font-size:clamp(2.35rem,9.6vw,3.65rem)}
+  .hi .hi-contact{gap:25px}.hi .hi-question{font-size:1.62rem}
+  .hi .hi-label{font-size:.72rem}
+  .hi .hi-words{font-size:1.42rem}
+  .hi .hi-lead,.hi .hi-copy,.hi .hi-contact p{font-size:1.07rem}
+  .hi .hi-width .hi-note{padding:24px}
+  .hi .hi-links{gap:18px}.hi a.hi-button{padding:14px 18px;font-size:.99rem}
+}
+@media(max-width:380px){.hi h1{font-size:10.1vw}.hi .hi-links{flex-direction:column;align-items:flex-start}}
+.hi .hi-opener>*,.hi .hi-split>*,.hi .hi-offers>*{min-width:0;overflow-wrap:anywhere}
+.hi .hi-note h2.hi-label{font:500 .79rem/1.5 var(--sans);letter-spacing:.13em;text-transform:uppercase}
+.hi .hi-section h2{hyphens:auto;text-wrap:pretty}
+.hi .hi-opener h1{hyphens:manual}
+.hi .hi-contact .hi-button:focus-visible{outline-color:white}
+
+</style>
+</head>
+<body id="topp">
+<nav class="site-nav" aria-label="Hovedmeny">
+  <div class="nav-inner">
+    <a class="signature" href="https://mariannletnes.com/">Mari-Ann Letnes</a>
+    <ul class="nav-links">
+      <li><a href="https://mariannletnes.com/omside.html">Om meg</a></li>
+      <li><a href="https://mariannletnes.com/forskning.html">Forskning</a></li>
+      <li><a href="#topp" aria-current="page">Hybrid intelligens</a></li>
+      <li><a href="https://mariannletnes.com/publikasjoner.html">Publikasjoner</a></li>
+      <li><a href="https://mariannletnes.com/english.html" lang="en">English</a></li>
+      <li><a href="https://mariletn.substack.com" target="_blank" rel="noopener" class="sub">Abonner</a></li>
+    </ul>
+  </div>
+</nav>
+<main class="hi" id="innhold">
+  <header class="hi-intro">
+    <div class="hi-width hi-opener">
+      <div>
+        <p class="hi-label">Hybrid intelligens i kunnskapsorganisasjoner</p>
+        <h1>Medarbeiderne bruker KI. <em>Hva lærer organisasjonen?</em></h1>
+        <p class="hi-lead">Jeg tilbyr foredrag, workshop og rådgivning for ledere og HR. Vi undersøker hvordan én medarbeiders erfaring med kunstig intelligens kan endre praksis i et helt team, og hva hver enkelt lærer av kollegene sine.</p>
+        <div class="hi-links">
+          <a class="hi-button" href="#tilbud">Se hva jeg tilbyr</a>
+          <a class="hi-link" href="#kontakt">Ta kontakt</a>
+        </div>
+      </div>
+      <aside class="hi-note" aria-labelledby="mote">
+        <h2 id="mote" class="hi-label">Et tenkt ledermøte</h2>
+        <div class="hi-record">
+          <p class="hi-sublabel">Sagt i møtet</p>
+          <p class="hi-words">«Vi kan <mark>prøve</mark> den nye rutinen i mai <mark>hvis</mark> kundeservice har kapasitet.»</p>
+        </div>
+        <div class="hi-record">
+          <p class="hi-sublabel">I referatet fra KI</p>
+          <p class="hi-words">«Ledergruppen <mark>vedtok</mark> å innføre den nye rutinen i mai.»</p>
+        </div>
+        <p class="hi-ask">Hvem oppdager at et forslag har blitt til et vedtak?</p>
+      </aside>
+    </div>
+  </header>
+  <section class="hi-width hi-section hi-split" aria-labelledby="individ">
+    <div>
+      <p class="hi-label">Individuell læring og kollektiv kunnskapsutvikling</p>
+      <h2 id="individ">Hva gjør dere i neste møte?</h2>
+    </div>
+    <div class="hi-copy">
+      <p>En medarbeider oppdager feilen. Hun kan rette referatet på noen sekunder. Men denne gangen tar hun det opp med lederen.</p>
+      <p>I neste møte viser de kollegene begge formuleringene. «Hvordan vet vi egentlig når vi har tatt en beslutning?» spør lederen.</p>
+      <p>En kollega påpeker at de ofte går videre til neste sak uten å avklare hva de er enige om. Gruppen prøver ut en ny rutine. Møtelederen avslutter hver sak med å skille mellom forslag, vedtak og åpne spørsmål.</p>
+      <p>Når medarbeideren senere leder et prosjektmøte, bruker hun det samme skillet. Hennes erfaring endret gruppens praksis. Det gruppen fant ut sammen, endret måten hun selv leder på.</p>
+    </div>
+  </section>
+  <section class="hi-warm" aria-labelledby="tilbud">
+    <div class="hi-width hi-section">
+      <p class="hi-label">Hybrid intelligens i profesjonell praksis</p>
+      <h2 id="tilbud">Foredrag, workshop og rådgivning om KI og ledelse</h2>
+      <div class="hi-offers">
+        <section>
+          <h3>Foredrag</h3>
+          <p class="hi-question">Blir vi dyktigere, eller får vi bare bedre svar?</p>
+          <p>Hybrid intelligens handler om hva mennesker og KI får til sammen. Med eksempler fra arbeidslivet viser jeg hvordan dere kan undersøke både kvaliteten på resultatet og hva medarbeiderne lærer underveis.</p>
+        </section>
+        <section>
+          <h3>Workshop for ledergrupper</h3>
+          <p class="hi-question">Hva skal vi undersøke sammen?</p>
+          <p>Vi velger én oppgave dere kjenner godt, for eksempel å skrive et beslutningsgrunnlag. Dere får med dere et forslag til en ny arbeidsmåte og kriterier for å vurdere den.</p>
+        </section>
+        <section>
+          <h3>Rådgivning for ledere og HR</h3>
+          <p class="hi-question">Hvordan følger vi opp det vi lærer?</p>
+          <p>Vi undersøker hvor i arbeidshverdagen kolleger kan sammenligne erfaringer, utfordre hverandres vurderinger og følge med på om det de lærer, endrer praksis over tid.</p>
+        </section>
+      </div>
+      <a class="hi-link" href="#kontakt">Snakk med meg om en samling</a>
+    </div>
+  </section>
+  <section class="hi-width hi-section hi-split" aria-labelledby="leder">
+    <div>
+      <p class="hi-label">Ledelse av lærende organisasjoner</p>
+      <h2 id="leder">Hva gjør lederen når kollegene lærer sammen?</h2>
+    </div>
+    <div class="hi-copy">
+      <p>Jeg heter Mari-Ann Letnes og er førsteamanuensis i pedagogikk ved NTNU. Jeg forsker på hvordan skoleledere og lærere sammen utvikler kompetanse i møte med digital teknologi.</p>
+      <p>Med utgangspunkt i denne forskningen vil jeg stille tre spørsmål til ledere også i andre deler av arbeidslivet.</p>
+      <div class="hi-questions">
+        <p>Hvor finner dere tid til å undersøke arbeidet sammen?</p>
+        <p>Hvordan avgjør dere om KI hever kvaliteten på en konkret oppgave?</p>
+        <p>Hvilke av dine egne vurderinger vil du som leder invitere medarbeiderne til å utfordre?</p>
+      </div>
+      <a class="hi-link" href="https://doi.org/10.1080/02619768.2025.2565634">Les studien min om IKT-koordinatorens rolle i skolen</a>
+    </div>
+  </section>
+  <section class="hi-end" aria-labelledby="kontakt">
+    <div class="hi-width hi-section hi-contact">
+      <div>
+        <h2 id="kontakt">Hva vil dere bli bedre på?</h2>
+        <p>Fortell meg hvem dere vil samle, og gi gjerne ett eksempel på en oppgave der dere bruker KI. Da har vi et utgangspunkt for en samtale om hva som passer for dere.</p>
+      </div>
+      <a class="hi-button" href="https://mariannletnes.com/omside.html#:~:text=Ta%20gjerne%20kontakt">Kontakt Mari-Ann Letnes</a>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <a class="signature" href="https://mariannletnes.com/">Mari-Ann Letnes</a>
+    <p class="footer-info">
+      Institutt for lærerutdanning &nbsp;·&nbsp; NTNU &nbsp;·&nbsp; <a href="mailto:mari.ann.letnes@ntnu.no">mari.ann.letnes@ntnu.no</a><br>
+      <a href="https://mariannletnes.com/forskning.html">Forskning</a> &nbsp;·&nbsp; <a href="#topp">Hybrid intelligens</a> &nbsp;·&nbsp; <a href="https://mariannletnes.com/publikasjoner.html">Publikasjoner</a> &nbsp;·&nbsp; <a href="https://mariannletnes.com/omside.html">Om meg</a>
+    </p>
+  </div>
+</footer>
+</body>
+</html>
