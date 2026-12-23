@@ -36,9 +36,9 @@
 .hi .hi-width{width:min(87%,1190px);margin-inline:auto}
 .hi .hi-intro,.hi .hi-end{background:var(--blue);color:var(--ivory)}
 .hi .hi-opener{display:grid;grid-template-columns:1.46fr 1fr;align-items:center;gap:clamp(42px,6vw,96px);padding-block:clamp(66px,6.5vw,106px)}
-.hi .hi-label,.hi .hi-sublabel{font:500 .79rem/1.5 var(--sans);text-transform:uppercase;letter-spacing:.13em;color:var(--clay)}
+.hi .hi-label{font:500 .79rem/1.5 var(--sans);text-transform:uppercase;letter-spacing:.13em;color:var(--clay)}
 .hi .hi-opener>div>.hi-label{color:var(--apricot)}
-.hi h1,.hi h2,.hi .hi-question,.hi .hi-words{font:400 1.3rem/1.22 var(--serif);letter-spacing:-.027em;text-wrap:balance}
+.hi h1,.hi h2,.hi .hi-question{font:400 1.3rem/1.22 var(--serif);letter-spacing:-.027em;text-wrap:balance}
 .hi h1{font-size:clamp(3.1rem,5.1vw,4.8rem);line-height:1.04;margin:.34em 0;letter-spacing:-.036em}
 .hi h1 em{display:block;color:var(--apricot);font-weight:inherit;font-style:italic}
 .hi .hi-lead{max-width:47ch;font-size:clamp(1.1rem,1.38vw,1.25rem);line-height:1.55;color:#f6f1ed}
@@ -49,13 +49,10 @@
 .hi a.hi-link:hover{text-decoration-thickness:2px}
 .hi a:focus-visible{outline:3px solid currentColor;outline-offset:5px}
 .hi a.hi-button:focus-visible{outline-color:white}
-.hi .hi-note{background:#fffaf1;color:var(--blue);padding:clamp(26px,3.2vw,48px);position:relative;border-radius:3px;box-shadow:8px 9px 0 -1px #465675}
-.hi .hi-note>h2{border-bottom:1px solid #c8b5a5;padding-bottom:18px}
-.hi .hi-record{padding-top:1.45rem}
-.hi .hi-sublabel{font-size:.91rem;color:#4c586d;letter-spacing:.015em;text-transform:none}
-.hi .hi-words{margin-top:.34rem;font-size:clamp(1.4rem,1.84vw,1.78rem);line-height:1.25;letter-spacing:-.01em;text-wrap:pretty}
-.hi mark{background:linear-gradient(transparent 58%,#f2c3a2 58%,#f2c3a2 94%,transparent 94%);color:inherit;padding:0}
-.hi .hi-ask{font-size:1.02rem;padding-top:1.18rem;margin-top:1.6rem;border-top:1px solid #c8b5a5;line-height:1.45;color:#75422d}
+.hi .hi-note{background:#fffaf1;color:var(--blue);padding:clamp(24px,2.65vw,40px);position:relative;border-radius:3px;box-shadow:8px 9px 0 -1px #465675}
+.hi .hi-note .hi-record{font:400 clamp(1.19rem,1.55vw,1.38rem)/1.34 var(--serif);letter-spacing:-.012em;text-wrap:pretty;hyphens:auto}
+.hi .hi-note .hi-record strong{display:block;font:500 .82rem/1.35 var(--sans);text-transform:none;letter-spacing:.035em;color:var(--clay);margin-bottom:.34rem}
+.hi .hi-note .hi-record+.hi-record{border-top:1px solid #d3c5b5;padding-top:1.12rem;margin-top:1.12rem}
 .hi .hi-section{padding-block:clamp(58px,6.3vw,94px)}
 .hi .hi-split{display:grid;grid-template-columns: .94fr 1.1fr;gap:clamp(42px,8vw,138px)}
 .hi h2{font:400 clamp(2.1rem,3.12vw,3.3rem)/1.12 var(--serif);letter-spacing:-.03em}
@@ -63,7 +60,7 @@
 .hi .hi-copy>p+p{margin-top:.94em}
 .hi .hi-copy>p:first-child{font-weight:500}
 .hi .hi-warm{background:#f2ece2}
-.hi #tilbud{max-width:28ch}
+.hi #tilbud{max-width:100%;text-wrap:balance}
 .hi .hi-offers{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(28px,4vw,67px);margin-block:42px 28px}
 .hi .hi-offers section{border-top:1px solid #b9a89b;padding:20px 0 0}
 .hi h3{font:500 1.05rem/1.4 var(--sans);color:var(--clay)}
@@ -90,16 +87,21 @@
   .hi h1{font-size:clamp(2.35rem,9.6vw,3.65rem)}
   .hi .hi-contact{gap:25px}.hi .hi-question{font-size:1.62rem}
   .hi .hi-label{font-size:.72rem}
-  .hi .hi-words{font-size:1.42rem}
   .hi .hi-lead,.hi .hi-copy,.hi .hi-contact p{font-size:1.07rem}
   .hi .hi-width .hi-note{padding:24px}
   .hi .hi-links{gap:18px}.hi a.hi-button{padding:14px 18px;font-size:.99rem}
 }
 @media(max-width:380px){.hi h1{font-size:10.1vw}.hi .hi-links{flex-direction:column;align-items:flex-start}}
 .hi .hi-opener>*,.hi .hi-split>*,.hi .hi-offers>*{min-width:0;overflow-wrap:anywhere}
-.hi .hi-note h2.hi-label{font:500 .79rem/1.5 var(--sans);letter-spacing:.13em;text-transform:uppercase}
 .hi .hi-section h2{hyphens:auto;text-wrap:pretty}
 .hi .hi-opener h1{hyphens:manual}
+@media(min-width:991px){.hi .hi-opener{grid-template-columns:1.28fr 1fr;gap:clamp(42px,5vw,78px)}}
+@media(min-width:811px){
+  @supports (grid-template-rows:subgrid){
+    .hi .hi-offers{row-gap:0}
+    .hi .hi-offers section{display:grid;grid-template-rows:subgrid;grid-row:span 3;align-items:start}
+  }
+}
 .hi .hi-contact .hi-button:focus-visible{outline-color:white}
 
 </style>
@@ -130,30 +132,22 @@
           <a class="hi-link" href="#kontakt">Ta kontakt</a>
         </div>
       </div>
-      <aside class="hi-note" aria-labelledby="mote">
-        <h2 id="mote" class="hi-label">Et tenkt ledermøte</h2>
-        <div class="hi-record">
-          <p class="hi-sublabel">Sagt i møtet</p>
-          <p class="hi-words">«Vi kan <mark>prøve</mark> den nye rutinen i mai <mark>hvis</mark> kundeservice har kapasitet.»</p>
-        </div>
-        <div class="hi-record">
-          <p class="hi-sublabel">I referatet fra KI</p>
-          <p class="hi-words">«Ledergruppen <mark>vedtok</mark> å innføre den nye rutinen i mai.»</p>
-        </div>
-        <p class="hi-ask">Hvem oppdager at et forslag har blitt til et vedtak?</p>
+      <aside class="hi-note" aria-label="Tre spørsmål om læring og KI">
+        <p class="hi-record"><strong>Individet:</strong> Hva skjer med vår egen kompetanse når vi overlater deler av kunnskapsarbeidet til KI?</p>
+        <p class="hi-record"><strong>Fellesskapet:</strong> Hva skjer med den kollektive kunnskapsutviklingen når svaret foreligger før den faglige samtalen har begynt?</p>
+        <p class="hi-record"><strong>Ledelsen:</strong> Hvordan kan ledere skape betingelser for at samspillet med KI utvikler både individuell og kollektiv kompetanse?</p>
       </aside>
     </div>
   </header>
   <section class="hi-width hi-section hi-split" aria-labelledby="individ">
     <div>
       <p class="hi-label">Individuell læring og kollektiv kunnskapsutvikling</p>
-      <h2 id="individ">Hva gjør dere i neste møte?</h2>
+      <h2 id="individ">Hvorfor la elevene bort manuset?</h2>
     </div>
     <div class="hi-copy">
-      <p>En medarbeider oppdager feilen. Hun kan rette referatet på noen sekunder. Men denne gangen tar hun det opp med lederen.</p>
-      <p>I neste møte viser de kollegene begge formuleringene. «Hvordan vet vi egentlig når vi har tatt en beslutning?» spør lederen.</p>
-      <p>En kollega påpeker at de ofte går videre til neste sak uten å avklare hva de er enige om. Gruppen prøver ut en ny rutine. Møtelederen avslutter hver sak med å skille mellom forslag, vedtak og åpne spørsmål.</p>
-      <p>Når medarbeideren senere leder et prosjektmøte, bruker hun det samme skillet. Hennes erfaring endret gruppens praksis. Det gruppen fant ut sammen, endret måten hun selv leder på.</p>
+      <p>I et forskningsprosjekt i videregående skole skulle en gruppe elever lage en podkast. KI skrev et ferdig manus med fem roller. Da elevene prøvde å lese det høyt, opplevde de at det ble vanskelig å snakke fritt. En av dem beskrev hvordan refleksjonen forsvant.</p>
+      <p>Elevene la bort manuset. De tok med seg innspill fra KI og snakket videre med egne ord.</p>
+      <p>Tenk på en sak dere nylig drøftet i ledergruppen. Hvis KI hadde skrevet en anbefaling på forhånd, hva ville dere fortsatt hatt behov for å tenke gjennom sammen?</p>
     </div>
   </section>
   <section class="hi-warm" aria-labelledby="tilbud">
@@ -163,18 +157,18 @@
       <div class="hi-offers">
         <section>
           <h3>Foredrag</h3>
-          <p class="hi-question">Blir vi dyktigere, eller får vi bare bedre svar?</p>
-          <p>Hybrid intelligens handler om hva mennesker og KI får til sammen. Med eksempler fra arbeidslivet viser jeg hvordan dere kan undersøke både kvaliteten på resultatet og hva medarbeiderne lærer underveis.</p>
+          <p class="hi-question">Blir vi dyktigere av å arbeide med kunstig intelligens?</p>
+          <p>Hva lærer vi når vi ber KI om å foreslå en løsning? Med eksempler fra egen forskning viser jeg hvordan måten vi bruker KI på, kan påvirke hvilke spørsmål vi stiller, hva vi undersøker selv og hva vi lærer av hverandre.</p>
         </section>
         <section>
           <h3>Workshop for ledergrupper</h3>
-          <p class="hi-question">Hva skal vi undersøke sammen?</p>
-          <p>Vi velger én oppgave dere kjenner godt, for eksempel å skrive et beslutningsgrunnlag. Dere får med dere et forslag til en ny arbeidsmåte og kriterier for å vurdere den.</p>
+          <p class="hi-question">Hva skjer når KI får det første ordet?</p>
+          <p>Dere drøfter samme sak i to grupper. Den ene får et forslag fra KI med en gang. Den andre gjør egne vurderinger før den får se forslaget. Vi sammenligner spørsmålene og innvendingene som kom fram, og velger en arbeidsmåte dere vil prøve ut.</p>
         </section>
         <section>
           <h3>Rådgivning for ledere og HR</h3>
-          <p class="hi-question">Hvordan følger vi opp det vi lærer?</p>
-          <p>Vi undersøker hvor i arbeidshverdagen kolleger kan sammenligne erfaringer, utfordre hverandres vurderinger og følge med på om det de lærer, endrer praksis over tid.</p>
+          <p class="hi-question">Hvordan kan én medarbeiders erfaring endre praksis i teamet?</p>
+          <p>Vi tar utgangspunkt i en oppgave der medarbeiderne bruker KI. Sammen lager vi en plan for hvordan kolleger kan prøve ut hverandres løsninger, vurdere kvaliteten og dele erfaringer. Vi avtaler hvordan dere som ledere kan følge opp hva som endrer seg i praksis.</p>
         </section>
       </div>
       <a class="hi-link" href="#kontakt">Snakk med meg om en samling</a>
