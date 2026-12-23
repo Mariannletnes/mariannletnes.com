@@ -3,11 +3,13 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Om meg — Mari-Ann Letnes</title>
-<meta name="description" content="Mari-Ann Letnes er førsteamanuensis i pedagogikk ved Institutt for lærerutdanning, NTNU, og arbeider med digital kompetanse, pedagogisk praksis og profesjonsutvikling i barnehage, skole og lærerutdanning.">
-<meta property="og:title" content="Om meg — Mari-Ann Letnes">
-<meta property="og:description" content="Førsteamanuensis i pedagogikk ved NTNU. Digital kompetanse, pedagogisk praksis og profesjonsutvikling.">
-<meta property="og:image" content="https://mariannletnes.com/portrett-mork.jpg">
+<title>Om Mari-Ann Letnes | Læring, ledelse og kunstig intelligens</title>
+<meta name="description" content="Mari-Ann Letnes er førsteamanuensis i pedagogikk ved NTNU. Hun tilbyr foredrag og rådgivning om KI, læring og ledelse i utdanning og arbeidsliv.">
+<link rel="canonical" href="https://mariannletnes.com/omside.html">
+<meta property="og:title" content="Om Mari-Ann Letnes | Læring, ledelse og kunstig intelligens">
+<meta property="og:description" content="Hvordan lærer vi av hverandre når vi bruker kunstig intelligens? Om forskningen min og hva jeg tilbyr ledere, HR og fagmiljøer i utdanning.">
+<meta property="og:image" content="https://mariannletnes.com/portrett-plommemork.jpg">
+<meta property="og:image:alt" content="Portrett av Mari-Ann Letnes">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://mariannletnes.com/omside.html">
 <meta name="theme-color" content="#3A2433">
@@ -15,9 +17,89 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;1,9..144,300;1,9..144,400&family=Jost:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="stil.css">
+<link rel="stylesheet" href="stil.css" id="nettstil">
+<style>
+  .side-om .om-lenker{display:flex;flex-wrap:wrap;gap:.8rem 1.8rem;margin-top:1.5rem}
+  .side-om .om-lenker a,.side-om main p a:not(.button){color:inherit;text-decoration:underline;text-underline-offset:.23em;text-decoration-thickness:1px}
+  .side-om .om-lenker a:hover,.side-om main p a:hover{text-decoration-thickness:2px}
+  .side-om .hero .om-lenker{color:inherit;font-size:1.04rem}
+  .side-om :is(.nav-inner,.nav-links){flex-wrap:wrap}
+  .side-om :is(.contact,.card,.nav-links,.hero-inner)>*{min-width:0}
+  .side-om .contact a{overflow-wrap:anywhere}
+  .side-om :is(#oppdrag,#kontakt){scroll-margin-top:7rem}
+  .side-om a:focus-visible{outline:2px solid currentColor;outline-offset:5px}
+  .side-om .card.static a{pointer-events:auto}
+  .side-om .card.static p+p{margin-top:1em}
+  .side-om :is(h2,h3){text-wrap:balance;overflow-wrap:break-word;hyphens:auto}
+</style>
+<!-- Enkel visning når HTML-filen åpnes uten nettstedets felles stilark. -->
+<style id="lokalstil" media="not all">
+  *{box-sizing:border-box}
+  body{margin:0;color:#3a2433;background:#fcfaf6;font:400 1.12rem/1.58 Jost,"Avenir Next",Arial,sans-serif;overflow-wrap:anywhere}
+  a{color:inherit}
+  a:hover{text-decoration:underline}
+  h1,h2,h3,.signature{font:400 2rem/1.13 Fraunces,Georgia,serif;letter-spacing:-.025em;margin:0}
+  p{margin:0}
+  p+p{margin-top:.88rem}
+  .nav-inner,.hero-inner,.inner,.footer-inner{width:min(87%,1150px);margin:auto}
+  .nav-inner,.footer-inner,.contact,.hero-inner{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:1.5rem}
+  .nav-inner,.footer-inner{padding-block:1.45rem}
+  .nav-links{display:flex;list-style:none;align-items:center;gap:.7rem 1.35rem;margin:0;padding:0}
+  .nav-links,.footer-info,.portrait-label{font-size:.96rem}
+  .signature{font-size:1.65rem;font-style:italic}
+  .site-nav a,.signature,.portrait-link,.button{text-decoration:none}
+  .site-nav a:hover,.site-nav a[aria-current],.portrait-label{text-decoration:underline;text-underline-offset:.26rem}
+  .site-nav .sub{border:1px solid #a58c82;border-radius:2rem;display:inline-block;padding:.26rem .95rem}
+  .band,.hero{padding-block:clamp(2.8rem,5.5vw,5rem)}
+  .hero,.band-dark{background:#3a2433;color:#fffaf6}
+  .hero-inner>div{flex:1 1 58%;max-width:47rem}
+  .kicker,.section-label{font-size:.78rem;letter-spacing:.12em;text-transform:uppercase;color:#8c4636;font-weight:500}
+  .hero .kicker,.band-dark .section-label,h1 em{color:#f3c4a9}
+  h1{font-size:clamp(3.8rem,6vw,5.8rem);margin:.22em 0 .25em}
+  .hero-desc{font-size:clamp(1.17rem,1.72vw,1.44rem);max-width:54ch;line-height:1.5}
+  .portrait-link{text-align:center}
+  .portrait{display:block;position:relative;width:clamp(175px,21vw,270px);margin:0 auto .75rem;aspect-ratio:900/1124}
+  .portrait img{width:100%;height:100%;object-fit:cover;border-radius:4px}
+  .portrait .alt{position:absolute;inset:0;opacity:0}
+  .portrait-link:is(:focus,:hover) .alt{opacity:1}
+  .prose{max-width:43rem;margin:auto}
+  h2{font-size:clamp(2rem,3.1vw,2.85rem);margin:.38em 0 .53em}
+  p+h2:not(.section-heading):not(#bakgrunn){margin-top:1.2em}
+  .band-lin{background:#f2ebe4}
+  .section-intro{max-width:45rem}
+  .card-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(2rem,5vw,5rem);margin-top:2rem}
+  .card{border-top:1px solid #b5a39c;padding-top:1.5rem}
+  h3{font-size:1.7rem;margin-bottom:.65em}
+  .contact>div{max-width:42rem}
+  .button{display:inline-flex;gap:1.25rem;align-items:center;padding:.88rem 1.5rem;border-radius:3rem;background:#f3c4a9;color:#3a2433}
+  .button svg{width:1rem;height:1rem}
+  .footer-inner{padding-block:2.5rem}
+  @media(max-width:780px){
+    .hero-inner{display:block}
+    .portrait-link{display:inline-flex;align-items:center;gap:1rem;margin-top:1.5rem;text-align:left}
+    .portrait{width:6rem;margin:0;flex-shrink:0}
+    .card-grid{grid-template-columns:1fr}
+    .nav-links{gap:.55rem 1rem}
+    .nav-inner{gap:1rem}
+  }
+</style>
+<script>
+  if (!document.getElementById('nettstil').sheet) {
+    document.getElementById('lokalstil').media = 'all';
+    if (location.protocol === 'file:') {
+      document.addEventListener('DOMContentLoaded', function () {
+        document.querySelectorAll('a[href]').forEach(function (a) {
+          const href = a.getAttribute('href');
+          if (/^[a-z-]+[.]html(?:#|$)/.test(href)) {
+            a.href = href === 'omside.html' ? '#topp' : new URL(href, 'https://mariannletnes.com/').href;
+          }
+        });
+      });
+    }
+  }
+</script>
 </head>
-<body class="side-om">
+<body class="side-om" id="topp">
 
 <nav class="site-nav" aria-label="Hovedmeny">
   <div class="nav-inner">
@@ -25,6 +107,7 @@
     <ul class="nav-links">
       <li><a href="omside.html" aria-current="page">Om meg</a></li>
       <li><a href="forskning.html">Forskning</a></li>
+      <li><a href="hybrid-intelligens.html">Hybrid intelligens</a></li>
       <li><a href="publikasjoner.html">Publikasjoner</a></li>
       <li><a href="english.html" lang="en">English</a></li>
       <li><a href="https://mariletn.substack.com" target="_blank" rel="noopener" class="sub">Abonner</a></li>
@@ -37,12 +120,16 @@
     <div>
       <p class="kicker">Førsteamanuensis i pedagogikk · Institutt for lærerutdanning, NTNU</p>
       <h1>Om <em>meg</em></h1>
-      <p class="hero-desc">Jeg arbeider med digital kompetanse, pedagogisk praksis og profesjonsutvikling i barnehage, skole og lærerutdanning.</p>
+      <p class="hero-desc">Jeg forsker på hvordan vi lærer av hverandre når vi bruker digital teknologi. Nå er jeg særlig opptatt av hva som skjer med den faglige samtalen når kunstig intelligens gir oss et svar før vi har rukket å tenke sammen.</p>
+      <div class="om-lenker">
+        <a href="#oppdrag">Foredrag og rådgivning</a>
+        <a href="#kontakt">Ta kontakt</a>
+      </div>
     </div>
     <a class="portrait-link" href="https://www.ntnu.no/ansatte/mari.ann.letnes" target="_blank" rel="noopener">
       <span class="portrait">
-        <img src="portrett-plommemork.jpg" alt="Portrett av Mari-Ann Letnes" width="900" height="1124">
-        <img src="portrett-lys.jpg" alt="" aria-hidden="true" class="alt" width="900" height="1124">
+        <img src="https://mariannletnes.com/portrett-plommemork.jpg" onerror="this.parentElement.style.display='none'" alt="Portrett av Mari-Ann Letnes" width="900" height="1124">
+        <img src="https://mariannletnes.com/portrett-lys.jpg" onerror="this.style.display='none'" alt="" aria-hidden="true" class="alt" width="900" height="1124">
       </span>
       <span class="portrait-label">Se profilen min hos NTNU</span>
     </a>
@@ -51,75 +138,68 @@
 
 <main>
 
-<section class="band">
+<section class="band" aria-labelledby="bakgrunn">
   <div class="inner">
     <div class="prose">
-      <p class="section-label">Faglig retning</p>
-      <h2>Teknologi som en del av det pedagogiske</h2>
-      <p>Et gjennomgående tema i arbeidet mitt er hvordan digital teknologi kan inngå i meningsfulle læringsprosesser — ikke som et tillegg til det pedagogiske, men som en del av det.</p>
-      <p>Et annet er hvordan utviklingsarbeid kan forankres i profesjonsfellesskapet over tid. Digital kompetanse utvikles sjelden av enkeltpersoner på kurs. Den utvikles kollektivt, i en organisasjon som har bestemt seg for noe og holder fast ved det over flere år.</p>
+      <p class="section-label">Min faglige bakgrunn</p>
+      <h2 id="bakgrunn">Fra kunst og håndverk til kunstig intelligens</h2>
+      <p>Jeg har undervist i kunst og håndverk i skolen og i lærerutdanningen. I <a href="post-fra-phd-avhandling-til-boker.html">doktorgradsarbeidet mitt</a> fulgte jeg barn og pedagoger i en barnehage. Med utgangspunkt i kunst laget de digitale fortellinger sammen.</p>
+      <p>For å forstå hvordan barna skapte mening, måtte jeg følge arbeidet underveis. Hva skjedde med en idé når et annet barn tok den opp og gjorde noe nytt med den?</p>
+      <p>I dag leder jeg forskergruppen NTED ved NTNU. Jeg undersøker fortsatt hvordan vi utvikler kunnskap sammen. I prosjektet <a href="post-forskning-leaddig.html">LeadDig</a> undersøker vi blant annet hva skoleledere selv lærer når de leder arbeidet med å utvikle lærernes digitale kompetanse.</p>
 
-      <h2>Hva du finner her</h2>
-      <p>De siste innleggene ligger på <a href="index.html">forsiden</a>. Prosjektene jeg arbeider i, både pågående og avsluttede, ligger under <a href="forskning.html">forskning</a>. Artikler og bøker finner du under <a href="publikasjoner.html">publikasjoner</a>.</p>
-      <p>Noen av innleggene er praktiske ressurser du kan bruke direkte i undervisning eller kompetanseutvikling — veiledninger, maler og verktøyoversikter. De er skrevet for å kunne deles videre.</p>
+      <h2>Hvem lærer av hvem?</h2>
+      <p>En erfaren medarbeider ser kanskje med én gang at noe mangler i et forslag fra KI. Hvis en ny kollega spør hvordan hun oppdaget det, må den erfarne sette ord på en vurdering hun vanligvis gjør uten å tenke over det.</p>
+      <p>Den nye kollegaen får innblikk i hva en erfaren fagperson ser etter. Samtidig kan spørsmålet få den erfarne til å revurdere noe hun lenge har tatt for gitt.</p>
+      <p>I arbeidet mitt med <a href="hybrid-intelligens.html">hybrid intelligens</a> er jeg særlig opptatt av hvordan ledere kan legge til rette for denne gjensidige læringen når medarbeiderne tar i bruk KI.</p>
+      <div class="om-lenker">
+        <a href="forskning.html">Forskningsprosjekter</a>
+        <a href="publikasjoner.html">Bøker og artikler</a>
+      </div>
     </div>
   </div>
-</section>
-
-<section class="quote" aria-label="Målet med siden">
-  <blockquote>Målet er å gjøre forskning og praksiserfaringer tilgjengelige, og samtidig gi konkrete innganger til videre arbeid i feltet.</blockquote>
-  <p class="quote-attr"><strong>Mari-Ann Letnes</strong> &nbsp;·&nbsp; NTNU</p>
 </section>
 
 <section class="band band-lin" aria-labelledby="oppdrag">
   <div class="inner">
     <p class="section-label">Foredrag og oppdrag</p>
     <h2 class="section-heading" id="oppdrag">Hva jeg kan bidra med</h2>
-    <p class="section-intro">Jeg holder jevnlig foredrag på konferanser i inn- og utland, og samarbeider med kommuner, barnehager og skoler om langsiktig kompetanseutvikling. Ta kontakt om noe av dette er aktuelt for dere.</p>
+    <p class="section-intro">Jeg holder foredrag på norsk og engelsk. På en samling for UDI tok jeg opp hvordan informasjonsansvarlige i asylmottak kan finne ut om de når fram til deltakerne. Her finner du <a href="https://mariannletnes.github.io/engasjerendelaring/">ressursene fra foredraget «Engasjerende læring»</a>.</p>
     <div class="card-grid two">
       <div class="card static">
-        <h3>Foredrag og konferanser</h3>
-        <p>Keynotes og faglige innlegg om generativ KI, profesjonsfaglig digital kompetanse, danning og estetiske læreprosesser. På norsk og engelsk.</p>
+        <h3>For ledere og HR</h3>
+        <p>Jeg tilbyr foredrag, verksteder for ledergrupper og rådgivning i næringslivet og offentlig sektor. Med utgangspunkt i en oppgave der dere bruker KI, undersøker vi hvordan dere vurderer resultatet og hva dere lærer underveis.</p>
+        <p><a href="hybrid-intelligens.html#tilbud">Se tilbudene om KI og ledelse</a></p>
       </div>
-
       <div class="card static">
-        <h3>Kompetanseutvikling over tid</h3>
-        <p>Langsiktig utviklingsarbeid sammen med kommuner og enkeltvirksomheter, forankret i profesjonsfellesskapet framfor enkeltstående kursdager.</p>
-      </div>
-
-      <div class="card static">
-        <h3>Fagdager og personalsamlinger</h3>
-        <p>Opplegg for kollegiet i en barnehage, en skole eller et lærerutdanningsmiljø, tilpasset det dere allerede arbeider med.</p>
-      </div>
-
-      <div class="card static">
-        <h3>Veiledning og rådgivning</h3>
-        <p>Faglig sparring på utviklingsplaner, prosjektsøknader og forskningsdesign innenfor feltene over.</p>
+        <h3>For barnehage, skole og lærerutdanning</h3>
+        <p>Jeg holder fagdager om estetiske læreprosesser, danning og profesjonsfaglig digital kompetanse. Jeg samarbeider med kommuner, barnehager og skoler om langsiktig utviklingsarbeid og gir råd om prosjektutvikling og forskningsdesign.</p>
+        <p><a href="index.html#innlegg">Se foredrag og faglige ressurser</a></p>
       </div>
     </div>
   </div>
 </section>
-
-</main>
 
 <section class="band band-dark" aria-labelledby="kontakt">
   <div class="inner contact">
     <div>
       <p class="section-label">Kontakt</p>
       <h2 class="section-heading" id="kontakt">Ta gjerne kontakt</h2>
-      <p>Jeg svarer på <a href="mailto:mari.ann.letnes@ntnu.no">mari.ann.letnes@ntnu.no</a> eller på telefon <a href="tel:+4741419295">414 19 295</a>.</p>
+      <p>Fortell kort om hva dere arbeider med og hvem dere ønsker å samle.</p>
+      <p>Du når meg på <a href="mailto:mari.ann.letnes@ntnu.no">mari.ann.letnes@ntnu.no</a> eller på telefon <a href="tel:+4741419295">414 19 295</a>.</p>
       <p>Institutt for lærerutdanning<br>Fakultet for samfunns- og utdanningsvitenskap<br>NTNU</p>
     </div>
     <a class="button light" href="mailto:mari.ann.letnes@ntnu.no">Send e-post <svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M2 6h8M6 2l4 4-4 4"/></svg></a>
   </div>
 </section>
 
+</main>
+
 <footer class="site-footer">
   <div class="footer-inner">
     <a class="signature" href="index.html">Mari-Ann Letnes</a>
     <p class="footer-info">
       Institutt for lærerutdanning &nbsp;·&nbsp; NTNU &nbsp;·&nbsp; <a href="mailto:mari.ann.letnes@ntnu.no">mari.ann.letnes@ntnu.no</a><br>
-      <a href="index.html">Forsiden</a> &nbsp;·&nbsp; <a href="forskning.html">Forskning</a> &nbsp;·&nbsp; <a href="publikasjoner.html">Publikasjoner</a> &nbsp;·&nbsp; <a href="omside.html">Om meg</a>
+      <a href="index.html">Forsiden</a> &nbsp;·&nbsp; <a href="forskning.html">Forskning</a> &nbsp;·&nbsp; <a href="hybrid-intelligens.html">Hybrid intelligens</a> &nbsp;·&nbsp; <a href="publikasjoner.html">Publikasjoner</a> &nbsp;·&nbsp; <a href="omside.html">Om meg</a>
     </p>
   </div>
 </footer>
